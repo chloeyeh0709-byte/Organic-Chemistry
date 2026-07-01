@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第二章：有機結構 | 有機化學互動講義</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="sidebar-overlay"></div>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">Ch</div>
+      <div class="brand-text">有機化學互動講義<small>Organic Chemistry Notes</small></div>
+      <button class="sidebar-close" aria-label="關閉選單">&times;</button>
+    </div>
+
+    <div class="sidebar-section-label">課程首頁</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="../index.html"><span class="chap-num">⌂</span> 回到首頁</a></li>
+    </ul>
+
+    <div class="sidebar-section-label">章節目錄</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="ch01.html"><span class="chap-num">01</span> 什麼是有機化學？</a></li>
+      <li>
+        <a class="chapter-link" href="ch02.html"><span class="chap-num">02</span> 有機結構</a>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#frameworks">碳氫骨架與官能基</a></li>
+          <li><a class="toc-link" href="#drawing">畫分子的三大原則</a></li>
+          <li><a class="toc-link" href="#chains">碳鏈與命名</a></li>
+          <li><a class="toc-link" href="#rings">碳環</a></li>
+          <li><a class="toc-link" href="#branches">分支與 R、Ar 符號</a></li>
+        </ul>
+      </li>
+      <li><a class="chapter-link" href="ch03.html"><span class="chap-num">03</span> 測定有機結構</a></li>
+      <li><a class="chapter-link" href="ch04.html"><span class="chap-num">04</span> 分子結構</a></li>
+      <li><a class="chapter-link" href="ch05.html"><span class="chap-num">05</span> 有機反應</a></li>
+    </ul>
+
+    <div class="sidebar-footer">改編自 Clayden《Organic Chemistry》第 1–5 章，繁體中文互動講義。</div>
+  </aside>
+
+  <div class="content-col">
+    <header class="topbar">
+      <button class="hamburger-btn" aria-expanded="false" aria-controls="sidebar">☰ 目錄</button>
+      <span class="topbar-title">第二章：有機結構</span>
+    </header>
+
+    <main class="main-content">
+      <div class="chapter-header">
+        <div class="chapter-eyebrow">CHAPTER 02</div>
+        <h1>有機結構</h1>
+        <p class="chapter-subtitle">超過 100 種元素、上千個原子——化學家如何把分子畫得既寫實又清楚？</p>
+      </div>
+
+      <div class="box box-molecular">
+        <div class="box-title">🧭 本章導覽</div>
+        <p><strong>銜接：</strong>本章不依賴第一章的內容，可獨立閱讀。</p>
+        <p><strong>將學到：</strong>有機化學通用的結構繪圖語言、命名時使用的縮寫、碳氫骨架與官能基的區別、如何寫實又簡潔地畫出分子。</p>
+        <p><strong>後續應用：</strong>第三章用光譜學鑑定分子結構；第四章解釋「為什麼」分子會長成這個形狀。</p>
+      </div>
+
+      <section class="content-section" id="frameworks">
+        <h2>碳氫骨架與官能基</h2>
+        <p>
+          有機化學研究含碳的化合物；幾乎所有有機化合物也含氫，大多數還含有氧、氮或其他元素。有機化學關注的是這些原子如何鍵結成穩定的分子結構，
+          以及這些結構在化學反應中如何變化。
+        </p>
+        <p>
+          觀察下列胺基酸：甘胺酸（glycine）與丙胺酸（alanine）只有 2–3 個碳原子；苯丙胺酸（phenylalanine）有 9 個；
+          離胺酸（lysine）是鏈狀的；色胺酸（tryptophan）含有環狀結構；甲硫胺酸（methionine）是單鏈，白胺酸（leucine）有分支，
+          脯胺酸（proline）的鏈則彎回自身形成環。
+        </p>
+        <p>
+          儘管碳骨架千變萬化，這些胺基酸卻擁有相似的化學性質：都能溶於水、都同時具有酸性與鹹性（兩性）、都能彼此連接形成蛋白質。
+          原因是：<strong>有機分子的化學性質，主要取決於少數幾種特定原子（O、N、S、P、Si……）所構成的「官能基」，
+          而非碳氫原子的數目或排列方式。</strong>
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">💡 關鍵概念</div>
+          <p>所有胺基酸都含有兩個官能基：<span class="formula">–NH₂</span>（胺基）與 <span class="formula">–CO₂H</span>（羧酸基）。碳骨架則被視為支撐這些官能基的「骨架」，就像人體骨骼支撐內臟器官一樣。</p>
+        </div>
+
+        <div class="box box-impact">
+          <div class="box-title">🪨 有機骨架與化石燃料</div>
+          <p>
+            有機分子若在無光、無氧環境中分解數百萬年，會變成純粹的碳氫骨架——原油主要就是碳與氫的混合物，煤炭則幾乎只剩碳。
+            雖然煤與石油的分子結構差異極大，它們卻有一個共通點：<strong>沒有官能基</strong>。因此它們的化學反應性極低，
+            唯一容易進行的反應是燃燒——這是一種相對劇烈的化學過程，遠不同於典型的有機反應。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="drawing">
+        <h2>畫分子的三大原則</h2>
+        <p>亞麻油酸（linoleic acid）是一種脂肪酸，可以用下列任何一種方式表示：</p>
+        <div class="struct-block">CH3CH2CH2CH2CH=CHCH2CH=CHCH2CH2CH2CH2CH2CH2CH2CO2H</div>
+        <p>
+          這種寫成一直線、鍵角都是 90° 或 180° 的畫法，在電腦排版尚未普及的年代很容易印刷，但它<strong>並不寫實</strong>。
+          X 光繞射顯示，飽和碳鏈實際上是鋸齒狀（zig-zag），鍵角接近 109°（四面體角，碳原子不涉及雙鍵時）或 120°（碳原子涉及雙鍵時）。
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">📏 三大繪圖原則</div>
+          <p><strong>原則一：把原子鏈畫成鋸齒狀（zig-zag）。</strong>這樣更貼近分子的真實立體形狀。</p>
+          <p><strong>原則二：省略碳原子上的氫原子與 C–H 鍵（除非有充分理由要畫出來）。</strong>因為只要知道每個碳原子要形成四個鍵，沒畫出來的鍵就代表氫原子。</p>
+          <p><strong>原則三：省略代表碳原子的大寫字母 C（除非有充分理由要畫出來）。</strong>鋸齒鏈上的每個轉折點與端點，預設就代表一個碳原子。</p>
+        </div>
+
+        <p>套用三個原則後，亞麻油酸可以簡化成：</p>
+        <div class="struct-block">      /\/\/\=\/\=\/\/\/\/\/\/\OH
+                                              \\
+                                               O   (羧酸官能基 -CO2H 清楚保留)</div>
+        <p>
+          這種畫法快得多，也更清楚——因為官能基（此處是羧酸基）不再被一堆 C 和 H 淹沒，鋸齒狀的碳鏈輪廓反而更加分明。
+        </p>
+
+        <div class="box box-example">
+          <div class="box-title">🖊️ 動手畫畫看：白胺酸（leucine）</div>
+          <p>
+            白胺酸原本畫成：<span class="formula">H₃C–CH(CH₃)–CH₂–CH(NH₂)–CO₂H</span>（帶有所有 C、H 標示）。
+            試著套用三大原則，把它改畫成鋸齒鏈加上兩個官能基（–NH₂ 與 –CO₂H）標示清楚的簡化版本。
+          </p>
+          <details>
+            <summary>顯示提示</summary>
+            <div class="answer">
+              <p>
+                主鏈為 4 個碳的鋸齒線，末端多一個分支代表異丙基上的甲基；鏈的一端標示 <span class="formula">NH₂</span>，
+                另一端連接畫出的 <span class="formula">CO₂H</span> 基團（因為它是官能基，通常會完整寫出而不簡化成鋸齒端點）。
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <h3>結構圖可依用途調整</h3>
+        <p>
+          同一個分子在不同情境下，可能需要用不同方式呈現。例如白胺酸作為酸時，鹼（如 OH⁻）會從羧酸基移除 H⁺；
+          這時我們會把 <span class="formula">CO₂H</span> 展開畫出 O–H 鍵，以便用彎箭頭清楚表示鍵的斷裂。
+          當白胺酸作為鹼時，胺基上的孤對電子會與質子形成新鍵，這時我們會把孤對電子明確畫出來。
+        </p>
+        <p>
+          結構圖也能表達立體資訊：以<strong>楔形實線</strong>表示鍵朝向紙面外（朝向讀者），以<strong>虛線（斜線）</strong>表示鍵朝向紙面內。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 三項提醒</div>
+          <ul>
+            <li>結構圖的原則是<strong>寫實、經濟（省略非必要細節）、清楚</strong>——並非死板的規則，而是幫助溝通的慣例。</li>
+            <li>只要有助於釐清或牽涉到反應中的鍵結變化，就把它畫出來；若會使圖面雜亂、模糊焦點，就省略它。</li>
+            <li>唯一的硬性原則：如果你把碳原子寫成大寫的 C，就必須把它所帶的所有 H 原子也寫出來；否則就統一省略。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-section" id="chains">
+        <h2>碳鏈與命名</h2>
+        <p>依照碳鏈長度，有一套通用的命名與縮寫系統，在書寫與繪圖時都非常實用：</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>碳原子數</th><th>基團名稱</th><th>化學式</th><th>縮寫</th><th>對應烷烴</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>methyl 甲基</td><td>–CH₃</td><td>Me</td><td>methane 甲烷</td></tr>
+              <tr><td>2</td><td>ethyl 乙基</td><td>–CH₂CH₃</td><td>Et</td><td>ethane 乙烷</td></tr>
+              <tr><td>3</td><td>propyl 丙基</td><td>–CH₂CH₂CH₃</td><td>Pr</td><td>propane 丙烷</td></tr>
+              <tr><td>4</td><td>butyl 丁基</td><td>–(CH₂)₃CH₃</td><td>Bu</td><td>butane 丁烷</td></tr>
+              <tr><td>5</td><td>pentyl 戊基</td><td>–(CH₂)₄CH₃</td><td>—</td><td>pentane 戊烷</td></tr>
+              <tr><td>6</td><td>hexyl 己基</td><td>–(CH₂)₅CH₃</td><td>—</td><td>hexane 己烷</td></tr>
+              <tr><td>10</td><td>decyl 癸基</td><td>–(CH₂)₉CH₃</td><td>—</td><td>decane 癸烷</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          這些縮寫（有時稱為「有機元素符號」）可以直接嵌入結構式中，就像使用元素符號一樣，例如甲硫胺酸可寫成
+          <span class="formula">MeS–CH₂CH₂–CH(NH₂)CO₂H</span>；四乙基鉛可簡寫為 <span class="formula">PbEt₄</span> 或 <span class="formula">Et₄Pb</span>。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">⚠️ 使用限制</div>
+          <p>
+            這些縮寫<strong>只能代表鏈的末端基團</strong>。例如離胺酸的長鏈不能簡寫成「Bu」，因為 Bu 固定代表 4 個碳，
+            而離胺酸的鏈長是 5 個碳。同理，<span class="formula">–(CH₂)₃CH₃</span>（4 個碳，正確地寫成 Bu）不可與
+            <span class="formula">–(CH₂)₄H</span>（誤把末端氫也算入而誤標為「Bu」）混淆。
+          </p>
+        </div>
+
+        <h3>異構物（isomers）</h3>
+        <div class="box box-derivation">
+          <div class="box-title">🔀 定義</div>
+          <p>
+            <strong>同分異構物</strong>指的是含有相同種類與數目原子，但連接方式不同的分子。<span class="formula">n-PrOH</span>（正丙醇）
+            與 <span class="formula">i-PrOH</span>（異丙醇）互為異構物；異構物不需要擁有相同的官能基——例如四氫呋喃（環醚）、
+            丁烯醇、丁酮、異丁醛，四者皆為 <span class="formula">C₄H₈O</span> 的異構物，但官能基完全不同。
+          </p>
+        </div>
+
+        <p>
+          分支結構同樣有專屬名稱與符號，最常見的是<strong>異丙基（i-Pr）</strong>——三個碳以分支方式連接，本質上仍是丙基的異構物。
+          鋰二異丙基醯胺（LDA，<span class="formula">LiNiPr₂</span>）是有機合成中常見的強鹼。
+          直鏈的丙基有時特別標示為 <span class="formula">n</span>-Pr（normal，「正」），以區別於分支型態。
+        </p>
+        <p>
+          其他常見分支基團還包括：<strong>異丁基（i-Bu）</strong>——CH₂ 連接一個異丙基，出現在止痛藥布洛芬（ibuprofen）中；
+          以及 <strong>第二丁基（s-Bu）</strong>——甲基與乙基共同連接在同一個碳上。
+        </p>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>「異丁基（i-Bu）」與「第二丁基（s-Bu）」都是丁基（C₄H₉）的異構物，兩者的結構差異是什麼？</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <p>
+                異丁基 <span class="formula">i-Bu = i-PrCH₂–</span>：連接點是一個 CH₂，再接上異丙基的中心碳。<br>
+                第二丁基 <span class="formula">s-Bu</span>：連接點本身就是那個「支點」碳，同時接有一個甲基與一個乙基。
+                換言之，i-Bu 的分支離連接點有一個 CH₂ 的距離，而 s-Bu 的分支直接發生在連接原子上。
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-section" id="rings">
+        <h2>碳環</h2>
+        <p>
+          環狀結構在有機分子中同樣常見。相傳德國化學家凱庫勒（Kekulé）夢見一條蛇咬住自己的尾巴，因而領悟苯是環狀結構——
+          不過奧地利學者洛施密特（Loschmidt）早在 4 年前（1861 年）就已提出苯的環狀表示法，孰先孰後至今仍有爭議。
+        </p>
+        <p>
+          環的命名沿用碳鏈名稱並加上字首「cyclo-」：三個碳的環是<strong>環丙烷（cyclopropane）</strong>（存在於天然除蟲菊酯的骨架中）、
+          四個碳是<strong>環丁烷（cyclobutane）</strong>（如費洛蒙 grandisol）、六個碳是<strong>環己烷（cyclohexane）</strong>（如人工甜味劑 cyclamate 的骨架）。
+        </p>
+
+        <div class="box box-impact">
+          <div class="box-title">⚽ 巴克明斯特富勒烯（buckminsterfullerene）</div>
+          <p>
+            這個以建築師 Buckminster Fuller 命名的分子，由 60 個碳原子組成的環系彎曲成足球狀的籠形結構，化學式為
+            <span class="formula">C₆₀</span>。數一數任一個交會點的鍵數，都恰好等於 4，因此完全不需要額外的氫原子。
+          </p>
+        </div>
+
+        <p>
+          類固醇激素（如睪固酮 testosterone、雌二醇 oestradiol）通常由四個稠合的環組成；某些天然物的環系統則錯綜複雜到令人嘆為觀止，
+          例如劇毒生物鹼<strong>士的寧（strychnine）</strong>。
+        </p>
+
+        <div class="box box-molecular">
+          <div class="box-title">🔬 芳香環：Ph 與 Ar</div>
+          <p>
+            當苯環透過<strong>單一</strong>碳原子連接到分子上時（例如苯丙胺酸），可簡稱為「苯基」，符號為 <span class="formula">Ph</span>（即 C₆H₅–）。
+          </p>
+          <p>
+            任何含苯環或相關環系的化合物稱為「芳香族（aromatic）」。<span class="formula">Ar</span>（aryl，芳基）則是更廣義的萬用符號，
+            代表<strong>任何取代過的苯環</strong>——例如苯酚寫成 PhOH，而 2,4,6-三氯苯酚、對乙醯胺基酚（paracetamol）、阿斯匹靈都可泛稱為 ArOH。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="branches">
+        <h2>分支、萬用符號 R 與 Ar</h2>
+        <p>
+          真實的碳氫骨架很少只是單純的鏈或環，通常是鏈、環、分支的組合——例如本章開頭提到的海洋毒素巴利卡毒素（palytoxin，含 129 個碳原子）、
+          聚苯乙烯（六員環懸掛在長碳鏈上），或使胡蘿蔔呈現橘色的 β-胡蘿蔔素。
+        </p>
+        <p>
+          在化學上，我們常常只關心官能基而非整個分子骨架。這時可以用萬用符號 <span class="formula">R</span> 代表「任何基團」——
+          例如把任意胺基酸統稱寫成 <span class="formula">R–CH(NH₂)–CO₂H</span>：當 R = H 時就是甘胺酸，R = Me 時就是丙胺酸。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 本章重點回顧</div>
+          <ul>
+            <li>畫分子要遵循「寫實、經濟、清楚」三原則：鋸齒狀碳鏈、省略 C–H、突顯官能基。</li>
+            <li>短碳鏈有標準名稱與縮寫（Me、Et、Pr、Bu……），但僅適用於鏈的末端。</li>
+            <li>環的命名加上字首 cyclo-；苯環連接時可簡寫為 Ph，任意取代苯環則用 Ar。</li>
+            <li>R 是萬用符號，代表分子中「其餘不重要的部分」，讓我們能聚焦於官能基本身的化學性質。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="chapter-nav-buttons">
+        <a class="nav-prev" href="ch01.html"><span class="nav-dir">上一章</span>← 第一章：什麼是有機化學？</a>
+        <a class="nav-next" href="ch03.html"><span class="nav-dir">下一章</span>第三章：測定有機結構 →</a>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

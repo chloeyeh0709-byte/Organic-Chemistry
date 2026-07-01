@@ -1,0 +1,22 @@
+{
+  "name": "organic-chemistry",
+  "version": "1.0.0",
+  "description": "繁體中文互動式有機化學學習講義（改編自 Clayden Organic Chemistry 第 1-5 章）",
+  "scripts": {
+    "prerender": "node prerender-math.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41729/git/chloeyeh0709-byte/Organic-Chemistry"
+  },
+  "keywords": [
+    "organic-chemistry",
+    "katex",
+    "interactive-textbook"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "katex": "^0.17.0"
+  }
+}

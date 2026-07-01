@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第三章：測定有機結構 | 有機化學互動講義</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="sidebar-overlay"></div>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">Ch</div>
+      <div class="brand-text">有機化學互動講義<small>Organic Chemistry Notes</small></div>
+      <button class="sidebar-close" aria-label="關閉選單">&times;</button>
+    </div>
+
+    <div class="sidebar-section-label">課程首頁</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="../index.html"><span class="chap-num">⌂</span> 回到首頁</a></li>
+    </ul>
+
+    <div class="sidebar-section-label">章節目錄</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="ch01.html"><span class="chap-num">01</span> 什麼是有機化學？</a></li>
+      <li><a class="chapter-link" href="ch02.html"><span class="chap-num">02</span> 有機結構</a></li>
+      <li>
+        <a class="chapter-link" href="ch03.html"><span class="chap-num">03</span> 測定有機結構</a>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#overview">光譜學總覽</a></li>
+          <li><a class="toc-link" href="#xray">X 光繞射</a></li>
+          <li><a class="toc-link" href="#mass-spec">質譜法</a></li>
+          <li><a class="toc-link" href="#isotopes">同位素與精確質量</a></li>
+          <li><a class="toc-link" href="#nmr-intro">NMR 基本原理</a></li>
+          <li><a class="toc-link" href="#chemical-shift">化學位移</a></li>
+          <li><a class="toc-link" href="#nmr-tour">¹³C NMR 實例導覽</a></li>
+        </ul>
+      </li>
+      <li><a class="chapter-link" href="ch04.html"><span class="chap-num">04</span> 分子結構</a></li>
+      <li><a class="chapter-link" href="ch05.html"><span class="chap-num">05</span> 有機反應</a></li>
+    </ul>
+
+    <div class="sidebar-footer">改編自 Clayden《Organic Chemistry》第 1–5 章，繁體中文互動講義。</div>
+  </aside>
+
+  <div class="content-col">
+    <header class="topbar">
+      <button class="hamburger-btn" aria-expanded="false" aria-controls="sidebar">☰ 目錄</button>
+      <span class="topbar-title">第三章：測定有機結構</span>
+    </header>
+
+    <main class="main-content">
+      <div class="chapter-header">
+        <div class="chapter-eyebrow">CHAPTER 03</div>
+        <h1>測定有機結構</h1>
+        <p class="chapter-subtitle">我們如何「真的知道」分子長什麼樣子？答案是光譜學。</p>
+      </div>
+
+      <div class="box box-molecular">
+        <div class="box-title">🧭 本章導覽</div>
+        <p><strong>銜接：</strong>第二章討論了有機分子有哪些可能的結構型態。</p>
+        <p><strong>將學到：</strong>X 光繞射、質譜法、¹³C NMR、¹H NMR 簡介、紅外線光譜如何各自提供結構線索。</p>
+        <p><strong>後續應用：</strong>第 13 章會深入 ¹H NMR；第 18 章整合所有方法解出未知結構。</p>
+      </div>
+
+      <section class="content-section" id="overview">
+        <h2>光譜學總覽</h2>
+        <p>
+          第二章鼓勵各位把分子畫得寫實一些——但這帶出一個核心問題：<strong>我們怎麼知道分子「真正」長什麼樣子？</strong>
+          答案是：我們真的知道。現代有機化學最重要的進展之一，就是能夠既精確又快速地確定分子結構，靠的正是<strong>光譜學（spectroscopy）</strong>。
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>射線或波與分子的交互作用</th><th>光譜方法</th><th>告訴我們什麼</th></tr></thead>
+            <tbody>
+              <tr><td>X 光被原子散射</td><td>測量散射圖形</td><td>鍵長與鍵角</td></tr>
+              <tr><td>無線電波使原子核共振</td><td>繪製共振頻率圖</td><td>碳氫骨架的對稱性與連結方式</td></tr>
+              <tr><td>紅外線使化學鍵振動</td><td>繪製吸收光譜圖</td><td>分子中的官能基</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>本章依序介紹三種方法：<strong>質譜法（分子量與原子組成）</strong>、<strong>核磁共振（對稱性、連結性）</strong>、<strong>紅外線光譜（官能基）</strong>，並以 X 光繞射作為「終極裁判」開場。</p>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 綜合實例：心臟病藥物 propranolol</div>
+          <p>要鑑定心臟藥物 propranolol，各種光譜方法各自貢獻什麼資訊？</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>方法</th><th>提供的資料</th></tr></thead>
+              <tbody>
+                <tr><td>質譜</td><td>分子量 259；原子組成 C₁₆H₂₁NO₂</td></tr>
+                <tr><td>¹³C NMR</td><td>碳骨架：無 C=O；10 個芳香碳；2 個接氧的碳；3 個其他飽和碳</td></tr>
+                <tr><td>紅外線</td><td>官能基：無 C=O；有 1 個 OH，1 個 NH</td></tr>
+                <tr><td>¹H NMR</td><td>氫原子分佈：2 個甲基；6 個芳香氫；3 個接氧碳上的氫；3 個接氮碳上的氫</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>把這些線索拼在一起，才能唯一確定 propranolol 的完整結構。</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="xray">
+        <h2>X 光繞射：終極裁判</h2>
+        <p>
+          X 光晶體繞射（X-ray crystallography）藉由讓結晶樣品繞射 X 光，從繞射圖形反推分子中原子的精確空間排列——
+          除了氫原子通常太輕、無法直接繞射 X 光，須從其餘結構推論其位置。
+        </p>
+        <p>
+          正是因為 X 光繞射，我們才確信飽和碳鏈確實是鋸齒狀，而非教科書早期畫的直線。1979 年，科學家利用 X 光繞射解出
+          甲氧基素（methoxatin）的結構——一種讓細菌能把甲烷轉化為甲醇的輔酶。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">⚖️ X 光繞射的兩大限制</div>
+          <ul>
+            <li>樣品必須是良好的<strong>結晶固體</strong>；液體或無法結晶的固體無法使用此法。</li>
+            <li>需要專業技術與較長時間（現代方法已縮短至數小時），因此日常結構鑑定通常優先使用 NMR，X 光留給最終確認困難的未知結構。</li>
+          </ul>
+        </div>
+
+        <div class="box box-impact">
+          <div class="box-title">⚠️ X 光繞射並非萬無一失</div>
+          <p>
+            抗生素 diazonamide A 的結構曾在 1991–2001 年間被誤判，原因是 X 光繞射難以分辨電子數相近的氧原子與氮原子。
+            直到 2002 年，化學家依「錯誤結構」合成出的化合物與天然物性質不符，才確認正確結構應為另一種排列——
+            這提醒我們：即使是最強大的結構鑑定工具，仍需要交叉驗證。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="mass-spec">
+        <h2>質譜法（Mass Spectrometry）</h2>
+        <p>
+          質譜儀無法直接秤量中性分子，而是透過測量「帶電荷離子」的質量來間接秤重——因為帶電粒子才能被電場控制。
+          質譜儀的三個基本元件是：<strong>將分子氣化並游離成帶電粒子束</strong>、<strong>依質荷比聚焦分離</strong>、<strong>偵測粒子</strong>。
+        </p>
+        <p>
+          最常見的游離方式是<strong>電子撞擊法（EI）</strong>：用高能電子束撞擊分子，撞掉一個電子，形成帶正電、帶有未成對電子的
+          「自由基陽離子（radical cation）」<span class="formula">M⁺•</span>。這個不穩定的離子可能進一步碎裂，但我們最關心的通常是
+          質量最重的那個離子峰（分子離子峰）。
+        </p>
+
+        <div class="box box-molecular">
+          <div class="box-title">🐝 案例：蜜蜂警報費洛蒙</div>
+          <p>
+            蜂群警報費洛蒙的 EI 質譜圖中，最高質量的峰在 <span class="formula">m/z = 114</span>，對應分子式 <span class="formula">C₇H₁₄O</span>，
+            也就是揮發性酮類 heptan-2-one（庚-2-酮）。只需微克等級的樣品即可完成鑑定。
+          </p>
+        </div>
+
+        <p>
+          除了電子撞擊法，還有<strong>化學游離法（CI）</strong>與<strong>電灑法（electrospray, ES）</strong>等較溫和的游離方式，
+          常會觀測到 <span class="formula">M+1</span>、<span class="formula">M+23</span>（加鈉）或 <span class="formula">M−1</span> 等離子峰，
+          優點是分子較不易碎裂，能完整保留分子量資訊。
+        </p>
+
+        <h3>質譜法可偵測同位素</h3>
+        <p>
+          氯的天然同位素比例約為 <sup>35</sup>Cl : <sup>37</sup>Cl ≈ 3 : 1；溴則接近 <sup>79</sup>Br : <sup>81</sup>Br ≈ 1 : 1。
+          由於質譜儀秤量的是「個別分子」的真實質量而非平均值，若分子含有一個氯原子，會在質譜圖上看到兩個相距 2 個質量單位、
+          強度比約 3:1 的峰；若含有一個溴原子，則會看到強度比接近 1:1 的兩個峰。
+        </p>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 案例：止痛藥 diclofenac 的同位素峰型</div>
+          <p>
+            diclofenac 鉀鹽的陰離子含有<strong>兩個氯原子</strong>，其質譜峰型呈現三根峰（M、M+2、M+4），
+            強度比約為 9:6:1，正好對應 <span class="formula">(3/4 × 3/4) : (2 × 3/4 × 1/4) : (1/4 × 1/4)</span> 的二項式機率分布。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="isotopes">
+        <h2>同位素與精確質量測定</h2>
+        <p>
+          碳的次要同位素 <sup>13</sup>C 天然豐度約 1.1%，雖然含量不高卻極為重要（因為它具有 NMR 活性）。任一分子離子峰的右側，
+          必定會出現一個小的 <span class="formula">[M+1]⁺</span> 峰，來自分子中某一個 <sup>12</sup>C 被 <sup>13</sup>C 取代的情形。
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 推導：由 M+1 峰估算碳原子數</div>
+          <p>
+            若分子中有 <span class="formula">n</span> 個碳原子，每一個碳都有 1.1% 的機率是 <sup>13</sup>C，因此 M⁺ 與 [M+1]⁺ 的強度比近似為：
+          </p>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.3843em;vertical-align:-0.936em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4483em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span><span class="mclose"><span class="mclose">]</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6973em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">+</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mclose"><span class="mclose">]</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7713em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">+</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0908em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1.1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">100</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+          <p>
+            例如汽油添加劑 Topanol 354（<span class="formula">C₁₅H₂₄O₂</span>，M = 236）含有 15 個碳原子，
+            預期 [M+1]⁺ 相對強度約為 <span class="formula">1.1 × 15 ≈ 16.5%</span>，與實驗觀測值吻合。
+          </p>
+        </div>
+
+        <p>
+          雖然一般質譜只能得到分子量，但不同原子組成可能對應相同的整數質量（例如 114 可能是 C₇H₁₄O、C₈H₁₈、C₆H₁₀O₂ 或 C₆H₁₄N₂）。
+          由於各同位素的精確質量並非整數（除了 <sup>12</sup>C 定義為 12.00000），利用<strong>高解析度質譜法</strong>可量出精確到小數點後
+          數位的質量，藉此唯一判定原子組成。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">🔢 氮原子個數判定法則（Nitrogen Rule）</div>
+          <p>
+            對只含 C、H、N、O、S 的分子：<strong>分子量為奇數，代表含奇數個氮原子；分子量為偶數，代表含偶數個氮原子（或不含氮）。</strong>
+            原因是 C、O、S、N 的原子量恰好都是偶數，只有 H 是奇數；而氮是唯一能形成奇數個鍵（3 個）的元素，
+            因此只含一個氮原子的分子，其氫原子數目、進而分子量必為奇數。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="nmr-intro">
+        <h2>核磁共振（NMR）基本原理</h2>
+        <p>
+          NMR 能偵測原子核，並判斷它們處在分子中什麼樣的化學環境。以丙醇為例，羥基上的氫原子明顯不同於碳骨架上的氫原子——
+          NMR（尤其是 ¹H，即質子 NMR）能輕易分辦這兩種不同環境的氫；同樣地，¹³C NMR 也能分辨分子中每一種不同的碳原子。
+        </p>
+        <p>
+          並非所有原子核都具有磁性：普通碳-12（<sup>12</sup>C）完全不與磁場作用，無法用 NMR 觀測；但次要同位素
+          <strong><sup>13</sup>C</strong> 具有磁性，<sup>1</sup>H（地球上最豐富的原子核）也具有磁性。
+          具磁性的原子核擁有一種稱為<strong>自旋（spin）</strong>的性質，讓原子核像羅盤指針一樣，能沿磁場方向或逆磁場方向「指向」，
+          並因此具有兩種不同能量的狀態。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">⚡ NMR 機器如何運作（四步驟）</div>
+          <ol>
+            <li>樣品溶於適當溶劑，置入極強的電磁場中，並快速旋轉以消除不均勻性。</li>
+            <li>以短促的射頻（radiofrequency）脈衝照射樣品，擾動兩能階間的平衡分布。</li>
+            <li>脈衝結束後，原子核從高能階弛豫回低能階時釋放的射頻訊號，會被靈敏的接收器偵測到。</li>
+            <li>經過運算處理，以「訊號強度 vs. 頻率」的圖譜呈現結果。</li>
+          </ol>
+        </div>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 電磁輻射能量與波長的關係</div>
+          <p>射頻波的能量遠低於可見光，兩者都遵循以下公式：</p>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0574em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">λ</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="mord mathnormal">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+          <p>其中 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">h</span></span></span></span> 為蒲朗克常數，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span> 為光速，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span></span></span></span> 為波長。無線電波波長可達數公尺，能量極低，
+          正好對應原子核自旋能階間微小的能量差，因此只需低能量的射頻輻射即可使原子核在兩能階間翻轉。</p>
+        </div>
+
+        <p>
+          為什麼不同碳原子會在不同頻率共振？答案是<strong>電子屏蔽（shielding）</strong>。每個原子核都被電子雲包圍，
+          電子在磁場中會產生微小的感應電流，進而產生一個方向相反、削弱外加磁場的小磁場，這種效應稱為「屏蔽」。
+          若某個碳原子附近的電子分布較少（例如鄰近拉電子的氧原子），該碳核感受到的屏蔽較弱（去屏蔽，deshielded），
+          共振頻率也就較高。
+        </p>
+      </section>
+
+      <section class="content-section" id="chemical-shift">
+        <h2>化學位移</h2>
+        <p>
+          電子分布的差異會影響：<strong>原子核感受到的局部磁場</strong>、<strong>共振頻率</strong>，以及<strong>該原子的化學性質</strong>。
+          這種頻率上的變化稱為<strong>化學位移（chemical shift）</strong>，符號為 <span class="formula">δ</span>。
+        </p>
+        <p>
+          由於共振的絕對頻率取決於儀器磁場強度，化學位移改以相對於參考物質<strong>四甲基矽烷（TMS，Si(CH₃)₄）</strong>的百分比（ppm）表示：
+        </p>
+        <div class="box box-derivation">
+          <div class="box-title">📐 化學位移的定義式</div>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0379em;">δ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.363em;vertical-align:-0.936em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord text"><span class="mord cjk_fallback">頻率</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">TMS</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord text"><span class="mord">(MHz)</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord cjk_fallback">頻率</span><span class="mord">(Hz)</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord text"><span class="mord cjk_fallback">頻率</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">TMS</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord text"><span class="mord">(Hz)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+          <p>
+            以此定義，TMS 本身的訊號恰好位於 <span class="formula">δ = 0</span> ppm；大多數有機化合物的碳訊號落在
+            <span class="formula">0–200</span> ppm 之間，且此比值<strong>與儀器磁場強度無關</strong>，因此不同機台測得的同一化合物，
+            化學位移數值仍然一致。
+          </p>
+        </div>
+
+        <p>以乙醇為例：接 OH 基的碳共振於 δ ≈ 57.8 ppm，而甲基碳共振於 δ ≈ 18.2 ppm——氧的拉電子效應使鄰近碳去屏蔽，向高頻（低磁場）方向位移。</p>
+
+        <div class="box box-note">
+          <div class="box-title">🧭 <sup>13</sup>C NMR 光譜的四個區域</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>化學位移範圍</th><th>對應碳環境</th></tr></thead>
+              <tbody>
+                <tr><td>0–50 ppm</td><td>飽和碳原子（不接氧）</td></tr>
+                <tr><td>50–100 ppm</td><td>飽和碳原子，鄰接氧</td></tr>
+                <tr><td>100–150 ppm</td><td>不飽和碳原子（C=C）</td></tr>
+                <tr><td>150–200 ppm</td><td>不飽和碳原子鄰接氧（C=O 羰基）</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>已知某化合物 ¹³C NMR 出現在 176.8、66.0、19.9 ppm 三個位置，請推測各對應哪一種碳環境。（提示：這是乳酸 lactic acid，HOCH(CH₃)CO₂H）</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <p>
+                176.8 ppm → 羧酸碳（C=O，不飽和且接氧，落在最去屏蔽區）；<br>
+                66.0 ppm → 接羥基的飽和碳（CH-OH）；<br>
+                19.9 ppm → 不接氧的飽和甲基碳（CH₃），落在最屏蔽（最高場）區域。
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-section" id="nmr-tour">
+        <h2>¹³C NMR 實例導覽</h2>
+        <p>
+          <strong>己二酸（hexanedioic acid）</strong>雖有 6 個碳原子，光譜卻只出現 3 個峰——因為分子具有對稱性：
+          兩個羧酸碳等價（174.2 ppm）、C2/C5 等價（33.2 ppm）、C3/C4 等價（24.0 ppm）。對稱性讓 NMR 光譜「合併」了化學環境相同的碳。
+        </p>
+        <p>
+          <strong>heptan-2-one</strong>（庚-2-酮，即蜜蜂費洛蒙分子）完全不具對稱性，因此 7 個碳呈現 7 個訊號，
+          其中羰基碳出現在最低磁場（208.8 ppm），末端甲基（C7）出現在最高磁場（13.9 ppm）。
+        </p>
+        <p>
+          <strong>BHT</strong>（C₁₅H₂₄O）雖有 15 個碳，卻因分子具有一個垂直鏡面對稱，光譜只呈現 7 個訊號——
+          6 個等價的第三丁基甲基合併成一個非常強的訊號（δ ≈ 30.4 ppm）。
+        </p>
+        <p>
+          <strong>對乙醯胺基酚（paracetamol）</strong>的苯環因醯胺基快速旋轉，使得平均而言苯環兩側等價，因此僅出現 4 個芳香碳訊號，
+          而非預期的 6 個——這說明了 NMR 觀測到的是「時間平均」後的分子環境。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 本章重點回顧</div>
+          <ul>
+            <li>X 光繞射提供最直接的立體結構資訊，但需要良好結晶樣品。</li>
+            <li>質譜法秤量分子的精確質量，並透過同位素峰型判斷是否含氯、溴，以及碳原子數目。</li>
+            <li>¹³C NMR 依化學位移（δ, ppm）分辨分子中不同化學環境的碳原子，四個位移區域對應飽和／不飽和、是否鄰接氧。</li>
+            <li>分子對稱性會使 NMR 訊號數目少於實際碳原子數目，這本身就是重要的結構線索。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="chapter-nav-buttons">
+        <a class="nav-prev" href="ch02.html"><span class="nav-dir">上一章</span>← 第二章：有機結構</a>
+        <a class="nav-next" href="ch04.html"><span class="nav-dir">下一章</span>第四章：分子結構 →</a>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
