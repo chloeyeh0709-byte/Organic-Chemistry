@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第四章：分子結構 | 有機化學互動講義</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="sidebar-overlay"></div>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">Ch</div>
+      <div class="brand-text">有機化學互動講義<small>Organic Chemistry Notes</small></div>
+      <button class="sidebar-close" aria-label="關閉選單">&times;</button>
+    </div>
+
+    <div class="sidebar-section-label">課程首頁</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="../index.html"><span class="chap-num">⌂</span> 回到首頁</a></li>
+    </ul>
+
+    <div class="sidebar-section-label">章節目錄</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="ch01.html"><span class="chap-num">01</span> 什麼是有機化學？</a></li>
+      <li><a class="chapter-link" href="ch02.html"><span class="chap-num">02</span> 有機結構</a></li>
+      <li><a class="chapter-link" href="ch03.html"><span class="chap-num">03</span> 測定有機結構</a></li>
+      <li>
+        <a class="chapter-link" href="ch04.html"><span class="chap-num">04</span> 分子結構</a>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#evidence">原子發射光譜的證據</a></li>
+          <li><a class="toc-link" href="#atomic-orbitals">原子軌域</a></li>
+          <li><a class="toc-link" href="#molecular-orbitals">分子軌域：雙原子分子</a></li>
+          <li><a class="toc-link" href="#bond-order">鍵級</a></li>
+          <li><a class="toc-link" href="#sigma-pi">σ 鍵與 π 鍵</a></li>
+          <li><a class="toc-link" href="#n2">完整範例：N₂ 分子</a></li>
+        </ul>
+      </li>
+      <li><a class="chapter-link" href="ch05.html"><span class="chap-num">05</span> 有機反應</a></li>
+    </ul>
+
+    <div class="sidebar-footer">改編自 Clayden《Organic Chemistry》第 1–5 章，繁體中文互動講義。</div>
+  </aside>
+
+  <div class="content-col">
+    <header class="topbar">
+      <button class="hamburger-btn" aria-expanded="false" aria-controls="sidebar">☰ 目錄</button>
+      <span class="topbar-title">第四章：分子結構</span>
+    </header>
+
+    <main class="main-content">
+      <div class="chapter-header">
+        <div class="chapter-eyebrow">CHAPTER 04</div>
+        <h1>分子結構</h1>
+        <p class="chapter-subtitle">分子不是原子的隨機堆疊——電子如何決定分子的形狀？</p>
+      </div>
+
+      <div class="box box-molecular">
+        <div class="box-title">🧭 本章導覽</div>
+        <p><strong>銜接：</strong>第二章學過如何畫分子；第三章學過如何用光譜法確認分子的形狀。</p>
+        <p><strong>將學到：</strong>電子如何填入原子軌域、原子軌域如何組合成分子軌域、為什麼有機分子傾向直線形、平面形或四面體形。</p>
+        <p><strong>後續應用：</strong>第 5 章起，反應性將直接建立在分子軌域的能量與形狀之上。</p>
+      </div>
+
+      <section class="content-section" id="evidence">
+        <h2>原子發射光譜的證據</h2>
+        <p>
+          我們怎麼知道分子有形狀？<strong>石墨</strong>與<strong>鑽石</strong>都只由碳原子組成，性質卻天差地遠——
+          石墨的碳原子排成六邊形的層狀結構，鑽石的碳原子則排成四面體陣列。組成原子相同，空間排列不同，性質就截然不同。
+        </p>
+        <p>
+          原子力顯微鏡（AFM）已經能直接「看見」并五苯（pentacene）等分子中一顆顆的原子；但更普遍地，我們藉由 X 光繞射、
+          質譜、NMR 等方法（第三章）間接推知分子形狀。而要解釋<strong>為什麼</strong>分子會呈現特定形狀，需要從電子的行為說起。
+        </p>
+        <p>
+          甲烷（CH₄）由一個碳原子與四個氫原子以正四面體排列而成；水（H₂O）與氨（NH₃）的分子形狀，其實正是「拿掉一兩個氫」
+          的四面體變體——這暗示<strong>決定分子形狀的是電子數目，而非原子數目本身</strong>。
+        </p>
+
+        <div class="box box-impact">
+          <div class="box-title">💡 鈉燈與量子化能階</div>
+          <p>
+            路燈中常見的鈉蒸氣燈會發出純橙黃色的光。1885 年瑞士中學教師巴耳末（Johann Balmer）發現氫原子光譜的譜線波長，
+            可用簡單的數學公式精確預測——這意味著氫原子中電子的能量只能存在於<strong>離散、精確的數值</strong>，
+            也就是說<strong>電子的能量是量子化的（quantized）</strong>。
+          </p>
+        </div>
+
+        <p>
+          電子同時具有粒子與波的性質。想像一條兩端固定的琴弦：它只能以特定的「諧波」振動——基頻、一個節點的第一泛音、
+          兩個節點的第二泛音……頻率不能連續變化，只能取特定的量子化數值。把電子視為一種「環繞原子核的駐波」，
+          就能直觀地理解為什麼電子只能佔據特定的量子化能階。
+        </p>
+      </section>
+
+      <section class="content-section" id="atomic-orbitals">
+        <h2>原子軌域</h2>
+        <p>
+          根據海森堡測不準原理，我們無法同時準確得知電子的位置與動量，因此必須把電子想像成在原子核周圍「機率分布」的雲霧，
+          而非繞行的行星。這種機率分布的三維形狀稱為<strong>原子軌域（atomic orbital）</strong>，由數學上的波函數決定。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">⚛️ s 軌域與 p 軌域</div>
+          <ul>
+            <li><strong>1s 軌域</strong>：氫原子最低能量的軌域，呈球形，沒有節點。</li>
+            <li><strong>2s 軌域</strong>：比 1s 高一個能階，同樣呈球形，但內部多一個「球形節點」（電子出現機率為零的球面）。</li>
+            <li><strong>2p 軌域</strong>：具方向性的啞鈴形，節點是一個「平面」而非球面，因此有三種互相垂直的方向（2p<sub>x</sub>、2p<sub>y</sub>、2p<sub>z</sub>）。</li>
+          </ul>
+        </div>
+
+        <p>
+          每個軌域最多容納 <strong>2 個電子</strong>（包立不相容原理），且這兩個電子必須自旋方向相反。當同一能階有多個簡併軌域時
+          （例如三個 2p 軌域能量相同），電子會依<strong>洪德定則（Hund's rule）</strong>優先<strong>單獨</strong>佔據不同軌域，
+          直到每個軌域都有一個電子後才開始成對——這是因為帶負電的電子彼此排斥，盡量分散能降低能量。
+        </p>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>氮原子（原子序 7）的電子排布為何？請依序列出各軌域的電子佔據情形。</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <p>
+                1s²  2s²  2p³：1s 與 2s 軌域各自填滿 2 個電子（成對）；三個 2p 軌域則依洪德定則，各自單獨佔據一個電子，
+                自旋方向相同——這正是氮原子在化合物中傾向形成三個共價鍵的原因之一。
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <p>
+          軌域除了形狀，還帶有數學上的<strong>相位（phase）</strong>——類似琴弦振動時，節點兩側的位移方向相反。
+          相位本身不代表電荷正負（軌域機率密度是波函數的平方，永遠為正），但相位的異同，決定了軌域彼此加成或抵消時的結果，
+          這正是理解分子軌域如何形成的關鍵。
+        </p>
+      </section>
+
+      <section class="content-section" id="molecular-orbitals">
+        <h2>分子軌域：雙原子分子</h2>
+        <p>
+          正如原子中的電子填入原子軌域，分子中的電子填入<strong>分子軌域（molecular orbital, MO）</strong>，
+          而分子軌域可以視為由組成原子的原子軌域「線性組合」（LCAO）而成。原子軌域是波函數，波可以同相（in phase）
+          或反相（out of phase）疊加：
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 兩個 1s 軌域的組合</div>
+          <p>
+            <strong>同相疊加</strong>：兩個 1s 軌域相加，電子雲集中在兩核之間，形成能量較低的<strong>鍵結軌域（bonding orbital）</strong>——
+            電子帶負電，吸引兩側原子核，形成化學鍵。
+          </p>
+          <p>
+            <strong>反相疊加</strong>：兩個 1s 軌域相減，兩核之間出現一個節面，電子傾向分布在核的外側，形成能量較高的
+            <strong>反鍵結軌域（antibonding orbital）</strong>，帶*號標示（如 σ*）——若電子填入此軌域，會削弱甚至破壞鍵結。
+          </p>
+        </div>
+
+        <p>
+          <strong>H₂ 分子</strong>：兩個氫原子各貢獻一個電子，兩個電子都填入能量較低的鍵結軌域，反鍵結軌域維持空的，
+          淨結果是兩核之間存在吸引力——這就是共價鍵存在的合理解釋。
+        </p>
+        <p>
+          <strong>He₂ 為何不存在：</strong>每個氦原子已有 2 個電子（1s² 已填滿），若形成 He₂，鍵結軌域與反鍵結軌域都會被填滿，
+          兩者的鍵結效應完全抵消——淨鍵結為零，分子無法穩定存在。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 建構分子軌域圖的三步驟</div>
+          <ol>
+            <li>畫出兩個原子與各自帶電子的原子軌域，分列兩側。</li>
+            <li>把原子軌域「相加」與「相減」，畫出對應的鍵結（低能量）與反鍵結（高能量）分子軌域，置於中間。</li>
+            <li>算出分子總電子數，由最低能量的分子軌域開始，每個軌域最多填入 2 個電子，依序向上填。</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="content-section" id="bond-order">
+        <h2>鍵級（Bond Order）</h2>
+        <p>
+          只有當鍵結軌域中的電子數目<strong>多於</strong>反鍵結軌域中的電子數目，兩原子之間才存在淨鍵結。我們把兩原子間的鍵數定義為「鍵級」：
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 鍵級公式</div>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">鍵級</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.113em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">(</span><span class="mord text"><span class="mord cjk_fallback">鍵結軌域中的電子數</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord cjk_fallback">反鍵結軌域中的電子數</span></span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+          <p>套用於 H₂ 與 He₂：</p>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord cjk_fallback">鍵級</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:1em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord cjk_fallback">單鍵</span></span><span class="mclose">)</span></span></span></span></span></div>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord cjk_fallback">鍵級</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathrm">H</span><span class="mord"><span class="mord mathrm">e</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:1em;"></span><span class="mopen">(</span><span class="mord text"><span class="mord cjk_fallback">無鍵結</span></span><span class="mclose">)</span></span></span></span></span></div>
+        </div>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>若一個假想雙原子分子的鍵結軌域填有 4 個電子，反鍵結軌域填有 2 個電子，鍵級是多少？這代表什麼鍵？</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">鍵級</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span></div>
+              <p>鍵級為 1，代表淨效果相當於一個單鍵，即使實際填入的電子總數比 H₂ 多。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-section" id="sigma-pi">
+        <h2>σ 鍵與 π 鍵</h2>
+        <p>
+          週期表中 Li 到 F 這一列的原子，電子分布在 2s 與 2p 軌域中。以雙原子分子 N₂ 為例，每個氮原子有三個互相垂直的 2p 軌域：
+          其中一個可以與另一原子的對應軌域「端對端（end-on）」重疊，另外兩個則只能「側面（side-on）」重疊。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">🔗 兩種鍵結對稱性</div>
+          <p>
+            <strong>σ 鍵（sigma bond）</strong>：由端對端重疊形成，分子軌域具有<strong>圓柱對稱性</strong>——沿鍵軸旋轉任意角度，
+            形狀都不變（就像雪茄或棒球棒）。1s–1s、2s–2s，以及 2p 軌域端對端重疊都能形成 σ 鍵。
+          </p>
+          <p>
+            <strong>π 鍵（pi bond）</strong>：由側面重疊形成，分子軌域<strong>不具</strong>圓柱對稱性——必須旋轉 180° 才能還原
+            （但相位相反）。電子雲分布在鍵軸的上下（或前後）兩側，而不是直接落在兩核連線上。
+          </p>
+        </div>
+
+        <p>
+          由於端對端重疊的效率通常優於側面重疊，2p–2p 形成的 σ 軌域能量低於對應的 π 軌域——這也是為什麼 σ 鍵通常比 π 鍵更強、更難斷裂。
+        </p>
+      </section>
+
+      <section class="content-section" id="n2">
+        <h2>完整範例：N₂ 分子的分子軌域</h2>
+        <p>
+          每個氮原子貢獻 7 個電子，N₂ 分子共有 14 個電子，需依序填入所有分子軌域。結果如下：
+        </p>
+        <ul>
+          <li><strong>1s 與 1s 組合</strong>：鍵結、反鍵結軌域都填滿（各 2 個電子）——兩者鍵結效應互相抵消，對整體鍵結沒有淨貢獻。</li>
+          <li><strong>2s 與 2s 組合</strong>：同樣鍵結、反鍵結軌域都填滿——同樣互相抵消。</li>
+          <li><strong>2p 端對端組合</strong>：形成 1 個 σ 鍵結軌域，填入 2 個電子，反鍵結 σ* 軌域維持空的 → <strong>貢獻 1 個 σ 鍵</strong>。</li>
+          <li><strong>2p 側面組合（兩對）</strong>：形成 2 個簡併的 π 鍵結軌域，各填入 2 個電子，對應的 π* 反鍵結軌域維持空的 → <strong>貢獻 2 個 π 鍵</strong>。</li>
+        </ul>
+        <p>
+          因此 N₂ 的淨鍵結為 <strong>1 個 σ 鍵 + 2 個 π 鍵 = 三鍵</strong>，鍵級為 3——這與氮氣異常穩定、化學惰性極高的實驗事實完全吻合。
+        </p>
+
+        <div class="box box-impact">
+          <div class="box-title">🌬️ 為什麼氮氣如此不活潑？</div>
+          <p>
+            N≡N 三鍵的鍵級高達 3，鍵能極大，使得空氣中約 78% 的氮氣幾乎不參與化學反應。這也是為什麼工業固氮（如哈柏法）
+            需要極高溫、高壓與催化劑，才能打斷這個異常穩定的三鍵，將氮轉化為可供植物利用的化合物。
+          </p>
+        </div>
+
+        <div class="box box-note">
+          <div class="box-title">📝 本章重點回顧</div>
+          <ul>
+            <li>分子形狀由電子（而非原子核）的排布決定；電子的能量是量子化的，佔據離散的原子軌域。</li>
+            <li>分子軌域由原子軌域「同相／反相」線性組合而成：同相 → 鍵結軌域（能量較低）；反相 → 反鍵結軌域（能量較高）。</li>
+            <li>鍵級 = (鍵結電子數 − 反鍵結電子數) ÷ 2，決定了鍵的數目與穩定性。</li>
+            <li>圓柱對稱的鍵稱為 σ 鍵（可由 s 或 p 軌域端對端形成）；不具圓柱對稱、由側面重疊形成的鍵稱為 π 鍵。</li>
+            <li>N₂ 的三鍵（1 σ + 2 π）是分子軌域理論解釋化學穩定性的經典範例。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="chapter-nav-buttons">
+        <a class="nav-prev" href="ch03.html"><span class="nav-dir">上一章</span>← 第三章：測定有機結構</a>
+        <a class="nav-next" href="ch05.html"><span class="nav-dir">下一章</span>第五章：有機反應 →</a>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一章：什麼是有機化學？ | 有機化學互動講義</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="sidebar-overlay"></div>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">Ch</div>
+      <div class="brand-text">有機化學互動講義<small>Organic Chemistry Notes</small></div>
+      <button class="sidebar-close" aria-label="關閉選單">&times;</button>
+    </div>
+
+    <div class="sidebar-section-label">課程首頁</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="../index.html"><span class="chap-num">⌂</span> 回到首頁</a></li>
+    </ul>
+
+    <div class="sidebar-section-label">章節目錄</div>
+    <ul class="chapter-nav">
+      <li>
+        <a class="chapter-link" href="ch01.html"><span class="chap-num">01</span> 什麼是有機化學？</a>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#intro">有機化學與你</a></li>
+          <li><a class="toc-link" href="#compounds">有機化合物</a></li>
+          <li><a class="toc-link" href="#industry">有機化學與工業</a></li>
+          <li><a class="toc-link" href="#elements">有機化學與週期表</a></li>
+        </ul>
+      </li>
+      <li><a class="chapter-link" href="ch02.html"><span class="chap-num">02</span> 有機結構</a></li>
+      <li><a class="chapter-link" href="ch03.html"><span class="chap-num">03</span> 測定有機結構</a></li>
+      <li><a class="chapter-link" href="ch04.html"><span class="chap-num">04</span> 分子結構</a></li>
+      <li><a class="chapter-link" href="ch05.html"><span class="chap-num">05</span> 有機反應</a></li>
+    </ul>
+
+    <div class="sidebar-footer">改編自 Clayden《Organic Chemistry》第 1–5 章，繁體中文互動講義。</div>
+  </aside>
+
+  <div class="content-col">
+    <header class="topbar">
+      <button class="hamburger-btn" aria-expanded="false" aria-controls="sidebar">☰ 目錄</button>
+      <span class="topbar-title">第一章：什麼是有機化學？</span>
+    </header>
+
+    <main class="main-content">
+      <div class="chapter-header">
+        <div class="chapter-eyebrow">CHAPTER 01</div>
+        <h1>什麼是有機化學？</h1>
+        <p class="chapter-subtitle">從你腦中的視網膜分子，到藥廠實驗室裡的抗癌藥物——有機化學無所不在。</p>
+      </div>
+
+      <section class="content-section" id="intro">
+        <h2>有機化學與你</h2>
+        <p>
+          當你閱讀這幾個字的時候，你的眼睛正在利用一種有機化合物——<strong>視黃醛（retinal）</strong>——把可見光轉換成神經訊號。
+          當你拿起這本講義時，你的肌肉正對糖分子進行化學反應，以取得所需的能量。當你在思考時，腦細胞之間的間隙正被簡單的有機分子
+          （神經傳導胺類）橋接，好讓神經衝動能在腦中傳遞。這一切，你完全不需要有意識地思考就能完成。你早已是一位技藝精湛的有機化學家。
+        </p>
+        <p>
+          有機化學始於十九世紀初，人們試圖理解生命的化學組成，如今它已成為餵養、穿著並治癒數百萬人的自信基礎科學。化學家與物理學家、
+          數學家合作理解分子如何運作，也與生物學家合作理解分子間的交互作用如何構成生命的一切。
+        </p>
+
+        <div class="box box-molecular">
+          <div class="box-title">🧬 分子檔案：兩個你身體裡的有機分子</div>
+          <p><span class="formula">11-cis-視黃醛</span>——吸收光線，使視覺得以產生的分子。</p>
+          <p><span class="formula">血清素（serotonin）</span>——人體內的神經傳導物質，結構中含有吲哚環與胺基。</p>
+        </div>
+
+        <p>
+          有機化學不只是研究自然界既有的分子，更重要的是它<strong>能創造自己還不存在的分子</strong>。我們需要研究自然中的分子，
+          因為它們本身很有趣，也因為它們的功能對我們的生活至關重要；但有機化學也不斷透過合成全新的分子，揭露生命運作的機制。
+        </p>
+        <p>
+          這樣的創造力帶給人類新材料（塑膠）、新染料、新香水、治療疾病的新藥物。有人認為這些人造的東西是「不天然」、甚至「危險」的，
+          但對有機化學家而言，這種區分毫無意義：鳥築巢、人類蓋房子，兩者都是利用地球上既有的分子、運用與生俱來的技巧建造出來的。
+          世界上只有<strong>一種化學</strong>——它同時發生在我們的腦與身體裡，也發生在燒瓶與反應器裡。
+        </p>
+      </section>
+
+      <section class="content-section" id="compounds">
+        <h2>有機化合物</h2>
+        <p>
+          有機化學起初是「生命的化學」，因為當時人們認為生物體內的化學與實驗室中的化學截然不同。後來它演變成「碳化合物的化學」，
+          尤其是煤炭中發現的化合物。而今日，它兩者兼具：只要是由碳與其他元素（存在於生物體、生物產物，或任何找得到碳的地方）組成的化合物，
+          都屬於有機化學的範疇。
+        </p>
+
+        <div class="box box-impact">
+          <div class="box-title">🌍 歷史側寫：從煤焦油到合成染料</div>
+          <p>
+            十九世紀化學家能取得的主要化學原料來源是<strong>煤炭</strong>。蒸餾煤炭得到照明與加熱用的煤氣（主要成分為氫氣與一氧化碳），
+            同時也產生富含芳香族化合物（苯、吡啶、酚、苯胺、噻吩）的黑色焦油。
+          </p>
+          <p>
+            1856 年，18 歲的英國化學家 <strong>威廉·柏金（William Perkin）</strong>在嘗試以苯胺合成奎寧時，意外得到紫色的「苯胺紫（mauveine）」，
+            從而開啟了合成染料工業，徹底改變了布料染色的歷史。
+          </p>
+        </div>
+
+        <p>
+          截至目前，人類已知的有機化合物超過 <strong>1,600 萬種</strong>。即使只考慮含碳原子數少於 30 的中等大小分子，理論上可能存在的
+          穩定化合物數量高達約 <span class="formula">10<sup>63</sup></span> 種——宇宙中的碳原子數量甚至不足以把它們全部做出來。
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 概念推演：為什麼會有這麼多有機化合物？</div>
+          <p>
+            碳原子最獨特之處，在於它能與幾乎所有元素（包括自己）形成穩定的共價鍵，並且可以組成鏈狀、環狀、分支狀等各種拓樸結構。
+            即使只用碳、氫、氧、氮四種元素，隨著鏈長增加，連結方式（同分異構的可能組合數）會以近似階乘的速度成長：
+          </p>
+          <p>
+            分子中碳原子數 <span class="formula">n</span> 每增加一個，可能的骨架排列方式（分支位置、環的大小、雙鍵位置……）就會成倍增加。
+            這正是為什麼即使限制在「30 個碳原子以下」，理論上可能的穩定化合物數量仍高達 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">63</span></span></span></span></span></span></span></span></span></span></span></span> 量級——這也說明了有機化學研究領域
+            為何如此浩瀚。
+          </p>
+        </div>
+
+        <h3>顏色、氣味與滋味</h3>
+        <p>
+          有機化合物的外觀千變萬化：結晶固體（如蔗糖）、油、蠟、塑膠、彈性體，或如汽油般無色易揮發的液體混合物。它們也不缺乏色彩——
+          從紅色的 3-methoxybenzocycloheptatriene-2-one，到藍色帶著胡椒味的薁（azulene），幾乎整個色譜都找得到對應的有機分子。
+        </p>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 案例：世界上最難聞的分子</div>
+          <p>
+            1889 年，德國弗萊堡市因裂解三硫代丙酮（trithioacetone）而發生「惡臭疏散事件」——瀰漫全城的氣味造成暈厥、嘔吐與恐慌撤離。
+            候選的「元兇」分子是<strong>丙烷二硫醇（propane dithiol）</strong>或 <strong>4-甲基-4-巰基戊-2-酮</strong>，兩者都帶有 <span class="formula">–SH</span>（硫醇）官能基。
+          </p>
+          <p>
+            相對地，臭鼬噴出的防禦液體也是兩種硫醇的混合物；而松露的迷人氣味則來自二甲基二硫醚（含 <span class="formula">S–S</span> 鍵）。
+            同樣含硫，卻造就天差地遠的嗅覺經驗——這正是有機化學迷人之處：結構的細微差異決定分子的性質。
+          </p>
+        </div>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>葡萄柚特有風味的來源分子，人類的嗅覺可以偵測到低至十億分之二（<span class="formula">2 × 10⁻⁵</span> ppb）的濃度。這代表什麼含意？請試著換算成日常生活可以想像的量。</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <p>
+                這個濃度大約相當於在一座相當大的湖泊中滴入一滴（約 10⁻⁴ mg）該化合物，人類仍然聞得出來。這說明嗅覺受器對某些官能基
+                （此處為硫醇基）具有極高的專一性與靈敏度，遠超過大多數化學分析儀器在未經濃縮前的偵測極限。
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <h3>訊息分子：費洛蒙</h3>
+        <p>
+          昆蟲無法群聚交談，卻能靠氣味找到同種的異性。香菸甲蟲的性費洛蒙 <strong>serricornin</strong> 只需從 65,000 隻雌蟲中萃取 1.5 mg
+          即可鑑定其結構；而吉普賽蛾的費洛蒙 <strong>disparlure</strong>，只要 <span class="formula">2 × 10⁻¹² g</span>
+          就足以在野外誘捕試驗中吸引雄蛾——這樣的靈敏度，展現了立體化學（分子的三維形狀）在生物辨識中的關鍵角色：
+          同一分子的鏡像異構物，甚至可能吸引「異性」或「同性」個體，或對雌雄大象傳遞完全不同的年齡訊息。
+        </p>
+      </section>
+
+      <section class="content-section" id="industry">
+        <h2>有機化學與工業</h2>
+        <p>
+          維他命 C（抗壞血酸）由瑞士藥廠 Roche 大規模製造；全世界的化學工業每年消耗巨量原油——單一家印度賈姆訥格爾（Jamnagar）煉油廠
+          每天處理 2 億公升原油。部分簡單化合物（如乙醇）既可由石油製造，也可由甘蔗發酵取得，特別是在巴西作為燃料使用。
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>成分（沐浴乳標示）</th><th>化學意義</th><th>用途</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>aqua</td><td>H₂O</td><td>溶劑</td></tr>
+              <tr><td>sodium laureth sulfate</td><td>C₁₂H₂₅(OCH₂CH₂)ₙOSO₃Na</td><td>清潔劑</td></tr>
+              <tr><td>glycerin</td><td>丙三醇 HOCH₂CH(OH)CH₂OH</td><td>保濕、助溶</td></tr>
+              <tr><td>citral / limonene</td><td>單萜烯類混合物</td><td>檸檬香氣</td></tr>
+              <tr><td>sodium benzoate</td><td>C₆H₅CO₂Na</td><td>防腐劑</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          這張表格說明了一件事：日常用品標示的「純天然」成分，往往仍是精確定義的有機化合物，只是來源不同（植物萃取 vs. 石化合成）。
+          從化學結構的角度來看，分子本身並無「天然」與「人工」之分。
+        </p>
+
+        <div class="box box-impact">
+          <div class="box-title">💊 藥物如何改變人類壽命</div>
+          <p>
+            現代人能活到老年，很大程度歸功於抗生素與抗病毒藥物。<strong>amoxicillin（安莫西林）</strong>核心結構是四員環的
+            β-內醯胺（β-lactam），專門瓦解細菌細胞壁；<strong>Tamiflu（克流感）</strong>是流感的第一道防線；
+            <strong>ritonavir（利妥那韋）</strong>則用於延緩愛滋病毒（HIV）的複製。
+          </p>
+          <p>
+            2009 年，降膽固醇藥物 Lipitor 與治療潰瘍的 Nexium 的年銷售額都超過 50 億美元，顯示安全有效新藥的研發，
+            背後代表的是龐大的經濟規模與社會需求。
+          </p>
+        </div>
+
+        <p>
+          農藥產業也依賴精細的有機分子設計：現代殺蟲劑往往模仿天然除蟲菊酯（pyrethrin）的結構並加以穩定化，
+          例如 decamethrin（第滅寧）對家蠅的安全係數超過一萬倍（相對於哺乳類），每公頃只需施用約 10 公克。
+        </p>
+      </section>
+
+      <section class="content-section" id="elements">
+        <h2>有機化學與週期表</h2>
+        <p>
+          本章介紹的所有化合物都建立在<strong>碳氫骨架</strong>之上。大多數同時含有氧和／或氮；部分含有硫或磷，也可能含有鹵素
+          （F、Cl、Br、I）。這些正是有機化學最常見的元素組合。從下一章開始，我們將學習如何清楚、精確、且符合慣例地
+          <strong>畫出</strong>這些分子的結構——這是所有有機化學家共通的「書寫語言」。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 本章重點回顧</div>
+          <ul>
+            <li>有機化學研究含碳化合物，範圍橫跨生命現象、天然物與人工合成分子。</li>
+            <li>已知有機化合物超過 1,600 萬種，理論可能數量遠超宇宙原子總數。</li>
+            <li>結構上極微小的差異（如官能基、立體構型）足以造成性質（顏色、氣味、生理活性）的巨大差異。</li>
+            <li>有機化學是龐大產業的基礎：染料、香精、清潔劑、藥物、農藥、聚合物皆源自於此。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="chapter-nav-buttons">
+        <span></span>
+        <a class="nav-next" href="ch02.html"><span class="nav-dir">下一章</span>第二章：有機結構 →</a>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

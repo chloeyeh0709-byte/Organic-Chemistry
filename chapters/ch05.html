@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第五章：有機反應 | 有機化學互動講義</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="sidebar-overlay"></div>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">Ch</div>
+      <div class="brand-text">有機化學互動講義<small>Organic Chemistry Notes</small></div>
+      <button class="sidebar-close" aria-label="關閉選單">&times;</button>
+    </div>
+
+    <div class="sidebar-section-label">課程首頁</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="../index.html"><span class="chap-num">⌂</span> 回到首頁</a></li>
+    </ul>
+
+    <div class="sidebar-section-label">章節目錄</div>
+    <ul class="chapter-nav">
+      <li><a class="chapter-link" href="ch01.html"><span class="chap-num">01</span> 什麼是有機化學？</a></li>
+      <li><a class="chapter-link" href="ch02.html"><span class="chap-num">02</span> 有機結構</a></li>
+      <li><a class="chapter-link" href="ch03.html"><span class="chap-num">03</span> 測定有機結構</a></li>
+      <li><a class="chapter-link" href="ch04.html"><span class="chap-num">04</span> 分子結構</a></li>
+      <li>
+        <a class="chapter-link" href="ch05.html"><span class="chap-num">05</span> 有機反應</a>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#collisions">分子碰撞與活化能</a></li>
+          <li><a class="toc-link" href="#attraction">電荷吸引與軌域重疊</a></li>
+          <li><a class="toc-link" href="#mechanism">反應機構：電子的流動</a></li>
+          <li><a class="toc-link" href="#nucleophile">認識親核試劑</a></li>
+          <li><a class="toc-link" href="#electrophile">認識親電子試劑</a></li>
+          <li><a class="toc-link" href="#curly-arrows">彎箭頭的畫法</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="sidebar-footer">改編自 Clayden《Organic Chemistry》第 1–5 章，繁體中文互動講義。</div>
+  </aside>
+
+  <div class="content-col">
+    <header class="topbar">
+      <button class="hamburger-btn" aria-expanded="false" aria-controls="sidebar">☰ 目錄</button>
+      <span class="topbar-title">第五章：有機反應</span>
+    </header>
+
+    <main class="main-content">
+      <div class="chapter-header">
+        <div class="chapter-eyebrow">CHAPTER 05</div>
+        <h1>有機反應</h1>
+        <p class="chapter-subtitle">大多數分子彼此相安無事——但一旦反應發生，電子究竟往哪裡流動？</p>
+      </div>
+
+      <div class="box box-molecular">
+        <div class="box-title">🧭 本章導覽</div>
+        <p><strong>銜接：</strong>第二章的結構繪圖、第三章的結構鑑定、第四章的分子軌域理論，都是理解反應性的基礎。</p>
+        <p><strong>將學到：</strong>分子為何通常不反應、為何有時會反應、親核試劑與親電子試劑的辨識、彎箭頭如何表示電子流動。</p>
+        <p><strong>後續應用：</strong>從第 6 章開始，全書其餘章節都建立在本章介紹的反應機構語言之上。</p>
+      </div>
+
+      <section class="content-section" id="collisions">
+        <h2>化學反應與活化能</h2>
+        <p>
+          裝著硫酸、氫氧化鈉、水或丙酮的試劑瓶，可以在實驗室櫃子裡安然存放好幾年而不發生變化；但只要把它們混合，
+          有些組合會劇烈反應。理解<strong>為什麼</strong>某些分子會反應、某些不會，以及如何用「電子的移動」描述反應過程，
+          是本章的核心目標。
+        </p>
+        <p>
+          分子要發生反應，需要理解兩種語言：<strong>結構的語言</strong>（原子、鍵、軌域——第二至四章的主題），
+          以及<strong>反應性的語言</strong>（如何從舊分子創造新分子）。
+        </p>
+        <p>
+          分子並非靜止不動：原子在鍵結範圍內小幅振動（紅外線光譜偵測到的伸縮與彎曲）；烷烴的 σ 鍵可自由旋轉，
+          但烯烴的 π 鍵不能自由旋轉；在液體或氣體中，整個分子更是不斷地移動、碰撞——分子的容器壁、彼此，甚至溶劑分子。
+          正是這種不間斷的熱運動驅動了化學反應。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">💥 並非每次碰撞都會反應</div>
+          <p>
+            分子表面覆蓋著一層帶負電的電子雲（成鍵與非成鍵軌域），因此大多數分子彼此排斥。要發生反應，
+            碰撞的分子對必須擁有足夠能量克服這種表面排斥力——這個最低能量門檻稱為<strong>活化能（activation energy）</strong>。
+            若能量不足，兩分子只會像撞球一樣彈開，交換動能後分道揚鑣，化學組成不變。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="attraction">
+        <h2>是什麼把分子拉在一起？</h2>
+        <h3>電荷吸引</h3>
+        <p>
+          當氯化鈉溶液與硝酸銀溶液混合，Ag⁺ 陽離子與 Cl⁻ 陰離子之間的靜電吸引力，足以克服排斥形成穩定的氯化銀晶格並沉澱。
+          但在有機化學中，穩定的有機陽離子與陰離子都相對少見，因此「陽離子直接遇上陰離子」的反應並不常見。
+        </p>
+        <p>
+          更常見的情形，是<strong>帶電荷的試劑（陽離子或陰離子）</strong>與<strong>帶有偶極的中性有機分子</strong>之間的吸引力。
+          例如帶負電的氰離子（CN⁻）會被甲醛（羰基帶部分正電的碳）吸引；即使是完全中性的水分子，也能透過氧原子上的
+          <strong>孤對電子</strong>與甲醛的偶極正端產生吸引。
+        </p>
+
+        <h3>軌域重疊</h3>
+        <p>
+          即使兩個分子都不帶電荷也沒有偶極，只要它們的分子軌域能夠有效交互作用，反應仍然可能發生。
+          經典的例子是烯類與溴的加成反應：乙烯與溴分子彼此都沒有淨電荷或偶極，但溴分子擁有一個能量很低的
+          <strong>空軌域</strong>（Br–Br 鍵的 σ* 反鍵結軌域），可以接受來自烯烴 π 鍵的電子——<strong>「填滿軌域」與「空軌域」的交互作用可以帶來吸引力並促成反應</strong>。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 分子如何被帶到一起：小結</div>
+          <ul>
+            <li>分子通常互相排斥，反應需要克服一定的<strong>活化能</strong>門檻。</li>
+            <li>大多數有機反應涉及<strong>填滿軌域與空軌域</strong>之間的交互作用。</li>
+            <li>許多反應（但非全部）也涉及電荷吸引，幫助克服電子雲的排斥。</li>
+            <li>少數離子反應則完全依賴電荷吸引。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-section" id="mechanism">
+        <h2>反應機構：電子從何處流向何處</h2>
+        <p>
+          當一對分子因上述交互作用足夠靠近，只要<strong>電子能從一個分子移動到另一個分子</strong>，反應就可能發生——
+          這正是<strong>反應機構（mechanism）</strong>的核心：詳細描述電子在反應過程中的移動路徑。
+        </p>
+
+        <div class="box box-derivation">
+          <div class="box-title">🎯 定義：親核試劑與親電子試劑</div>
+          <p>接受電子的分子稱為<strong>親電子試劑（electrophile，「喜愛電子者」）</strong>，符號 E 或 E⁺；</p>
+          <p>提供電子的分子稱為<strong>親核試劑（nucleophile，「喜愛原子核者」）</strong>，符號 Nu 或 Nu⁻。</p>
+          <div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1113em;vertical-align:-0.011em;"></span><span class="mord text"><span class="mord">Nu</span><span class="mord cjk_fallback">（親核試劑）</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel x-arrow"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1003em;"><span style="top:-3.322em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight x-arrow-pad"><span class="mord mtight"><span class="mord text mtight"><span class="mord cjk_fallback mtight">電子移動</span></span></span></span></span><span class="svg-align" style="top:-2.689em;"><span class="pstrut" style="height:2.7em;"></span><span class="hide-tail" style="height:0.522em;min-width:1.469em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.522em" viewBox="0 0 400000 522" preserveAspectRatio="xMaxYMin slice"><path d="M0 241v40h399891c-47.3 35.3-84 78-110 128
+-16.7 32-27.7 63.7-33 95 0 1.3-.2 2.7-.5 4-.3 1.3-.5 2.3-.5 3 0 7.3 6.7 11 20
+ 11 8 0 13.2-.8 15.5-2.5 2.3-1.7 4.2-5.5 5.5-11.5 2-13.3 5.7-27 11-41 14.7-44.7
+ 39-84.5 73-119.5s73.7-60.2 119-75.5c6-2 9-5.7 9-11s-3-9-9-11c-45.3-15.3-85
+-40.5-119-75.5s-58.3-74.8-73-119.5c-4.7-14-8.3-27.3-11-40-1.3-6.7-3.2-10.8-5.5
+-12.5-2.3-1.7-7.5-2.5-15.5-2.5-14 0-21 3.7-21 11 0 2 2 10.3 6 25 20.7 83.3 67
+ 151.7 139 205zm0 0v40h399900v-40z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.011em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">E</span><span class="mord cjk_fallback">（親電子試劑）</span></span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⇒</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">形成新鍵</span></span></span></span></span></span></div>
+        </div>
+
+        <p>
+          最簡單的例子：H⁺（親電子試劑）與 Cl⁻（親核試劑）結合形成 HCl，新鍵由親核試劑提供的電子形成。
+          由於這是「電子的移動」，我們用一種特殊的曲線箭頭來表示——稱為<strong>彎箭頭（curly arrow）</strong>，
+          以區別於單純代表「反應發生」的直線反應箭頭。
+        </p>
+        <p>
+          即使反應物都不帶電荷（例如氨 NH₃ 與硼烷 BH₃），只要氮原子的孤對電子（填滿的非鍵結軌域）能與硼原子的空
+          p 軌域交互作用，電子仍會從親核試劑（NH₃）流向親電子試劑（BH₃），形成新的 σ 鍵。
+        </p>
+      </section>
+
+      <section class="content-section" id="nucleophile">
+        <h2>認識親核試劑</h2>
+        <p>
+          親核試劑是<strong>帶負電荷</strong>或<strong>中性但帶有高能量填滿軌域（HOMO，最高已佔分子軌域）</strong>的物種。
+          最常見的類型是帶有<strong>非鍵結孤對電子</strong>的分子。
+        </p>
+
+        <div class="box box-molecular">
+          <div class="box-title">🔍 常見的親核試劑類型</div>
+          <ul>
+            <li><strong>含孤對電子的中性分子：</strong>氨、胺類、水、醇類（HOMO 為非鍵結的 sp³ 軌域）；膦、硫醇、硫化物（HOMO 能量更高，因為在較大的 3s／3p 軌域上）。</li>
+            <li><strong>帶負電荷且含孤對電子的陰離子：</strong>氫氧根、鹵離子——負電荷通常最適合形容整體，而非單指某一對孤對電子。</li>
+            <li><strong>π 鍵（C=C 雙鍵）：</strong>簡單烯類是較弱的親核試劑，其 HOMO 為 π 鍵結軌域，能量高於 σ 鍵。</li>
+            <li><strong>與電正性原子相連的 σ 鍵：</strong>如硼氫化物 BH₄⁻ 的 B–H 鍵、有機金屬化合物（如甲基鋰 MeLi）的 C–Li 鍵，這些鍵的電子因鍵結原子電負度低而能量偏高。</li>
+          </ul>
+        </div>
+
+        <div class="box box-note">
+          <div class="box-title">💡 最佳親核試劑的判斷準則</div>
+          <p><strong>最好的親核試劑，擁有能量最高的已佔分子軌域（HOMO）。</strong></p>
+        </div>
+      </section>
+
+      <section class="content-section" id="electrophile">
+        <h2>認識親電子試劑</h2>
+        <p>
+          親電子試劑是<strong>中性或帶正電荷</strong>、擁有<strong>空的原子或分子軌域</strong>的物種，能夠輕易接受電子。
+        </p>
+
+        <div class="box box-molecular">
+          <div class="box-title">🔍 常見的親電子試劑類型</div>
+          <ul>
+            <li><strong>帶正電荷的空軌域：</strong>質子 H⁺ 是最簡單的例子——一個空的、極低能量的 1s 軌域，幾乎能與任何親核試劑反應。</li>
+            <li><strong>中性分子的空原子軌域：</strong>硼烷（BH₃）、三氟化硼（BF₃）、三氯化鋁（AlCl₃）——硼與鋁屬於電正性元素，容易保有空軌域。</li>
+            <li><strong>與電負性原子形成的雙鍵：</strong>羰基化合物（C=O）是最重要的官能基之一，其低能量的 π* 軌域可接受電子，
+              且氧的拉電子效應使碳帶部分正電，進一步增強其親電性。</li>
+            <li><strong>與電負性原子形成的單鍵：</strong>如 HCl、CH₃Br——鹵素或其他電負性原子使 σ* 軌域能量降低，容易接受電子。</li>
+          </ul>
+        </div>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 特例：鹵素分子自身也是親電子試劑</div>
+          <p>
+            Br₂、Cl₂、I₂ 這類鹵素分子雖然沒有偶極，卻仍是很好的親電子試劑。原因是溴原子雖然電負度不算太高，
+            但原子半徑大，使用的是瀰散的 4s／4p 軌域，重疊效果較差，因而 Br–Br 鍵較弱，其 σ* 軌域能量偏低，容易接受電子。
+            相較之下，C–C 單鍵的 σ* 軌域能量很高，幾乎從不表現出親電性。
+          </p>
+        </div>
+
+        <div class="box box-note">
+          <div class="box-title">💡 最佳親電子試劑的判斷準則</div>
+          <p><strong>最好的親電子試劑，擁有能量最低的未佔分子軌域（LUMO）。</strong></p>
+        </div>
+
+        <div class="box box-derivation">
+          <div class="box-title">📐 為什麼「軌域能量相近」最重要？</div>
+          <p>
+            當親核試劑的 HOMO 與親電子試劑的 LUMO 能量非常接近時，兩者交互作用後產生的新分子軌域，能量下降幅度最大，
+            反應獲得的穩定化能量也最大——這正是<strong>最佳反應發生在能量相近的軌域之間</strong>的原因。
+            反之，若兩軌域能量差距很大，交互作用帶來的能量增益微乎其微，反應也就難以進行。
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="curly-arrows">
+        <h2>彎箭頭：反應機構的通用語言</h2>
+        <p>
+          彎箭頭是化學家用來精確又簡潔地說明反應機構最強大的工具。就像結構圖傳達分子的重要特徵而省略瑣碎細節一樣，
+          彎箭頭能表達軌域交互作用與電子移動的關鍵資訊，而不糾結於不必要的細節。
+        </p>
+
+        <div class="box box-note">
+          <div class="box-title">📝 彎箭頭的畫法規則</div>
+          <ul>
+            <li>彎箭頭代表<strong>一對電子</strong>從填滿軌域移向空軌域的移動——箭尾永遠始於代表一對電子的符號（孤對電子的兩個點、負電荷，或一條鍵）。</li>
+            <li>箭頭指向新鍵形成的位置（通常畫在兩原子連線上的某一點），或指向電子最終停留的原子（例如形成新的孤對電子時）。</li>
+            <li>若親核試劑攻擊的是<strong>反鍵結軌域</strong>（例如 Br–Br 的 σ*，或 C=O 的 π*），需要<strong>兩個箭頭</strong>：
+              一個畫出新鍵的形成，另一個畫出舊鍵的斷裂（電子往電負性較高的原子移動，形成新的孤對電子或負電荷）。</li>
+            <li>箭頭彎曲的方向、彎曲的程度都不影響其意義，只要清楚區別於代表「反應發生」的直線箭頭即可。</li>
+          </ul>
+        </div>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 範例一：氫氧根進攻質子（酸鹼反應）</div>
+          <p>
+            HO⁻ 的其中一對孤對電子作為箭尾，箭頭指向 H⁺ 與 O 之間即將形成的新鍵，生成水分子 H₂O。
+            這是最簡單的「一個箭頭、形成一個新鍵」的範例。
+          </p>
+        </div>
+
+        <div class="box box-example">
+          <div class="box-title">🧪 範例二：親核試劑進攻 Br–Br（兩個箭頭）</div>
+          <p>
+            二甲基硫醚的硫原子孤對電子作為第一個箭頭的箭尾，指向 S 與較近的 Br 原子之間形成的新鍵；
+            第二個箭頭則從 Br–Br 鍵的中心出發，箭頭指向較遠的 Br 原子，表示該鍵斷裂、電子完全轉移到那個溴原子上形成 Br⁻。
+          </p>
+        </div>
+
+        <div class="box box-selftest">
+          <div class="box-title">✅ 自我測驗</div>
+          <p>氨（NH₃）與強酸 HBr 反應生成銨鹽 NH₄⁺ 與 Br⁻。請描述這個反應需要幾個彎箭頭、各自的箭尾與箭頭指向何處。</p>
+          <details>
+            <summary>顯示參考答案</summary>
+            <div class="answer">
+              <p>
+                需要兩個彎箭頭：<br>
+                ① 箭尾從氨氮原子的孤對電子出發，箭頭指向 N 與 H 之間即將形成的新鍵（N 是親核試劑，攻擊 H–Br 的 σ* 反鍵結軌域）。<br>
+                ② 箭尾從 H–Br 鍵的中心出發，箭頭指向 Br 原子，表示該鍵斷裂，電子轉移到溴上形成 Br⁻。<br>
+                最終產物為 NH₄⁺（新形成 N–H 鍵）與 Br⁻。
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <div class="box box-note">
+          <div class="box-title">📝 本章重點回顧</div>
+          <ul>
+            <li>分子通常互相排斥；反應需要克服活化能，且大多牽涉填滿與空軌域之間的交互作用（有時也伴隨電荷吸引）。</li>
+            <li>親核試劑提供電子（高能量 HOMO：孤對電子、負電荷、π 鍵，或與電正性原子相連的 σ 鍵）。</li>
+            <li>親電子試劑接受電子（低能量 LUMO：空軌域、正電荷、與電負性原子相連的雙鍵或單鍵）。</li>
+            <li>彎箭頭精確表達電子從親核試劑流向親電子試劑的路徑，是貫穿全書反應機構的通用語言。</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="box box-impact">
+        <div class="box-title">🎓 課程小結：從結構到反應性</div>
+        <p>
+          第一章讓我們認識有機化學的廣度與重要性；第二章教會我們如何清楚地畫出分子結構；第三章介紹如何用光譜學驗證這些結構
+          確實存在；第四章從電子與分子軌域的角度解釋「為什麼」分子會呈現特定形狀；而本章則把這一切串聯起來，
+          說明分子的形狀與電子分布如何決定它會不會反應、如何反應。從下一章開始，我們將把這套語言應用在羰基化合物等
+          具體官能基的真實反應上。
+        </p>
+      </div>
+
+      <nav class="chapter-nav-buttons">
+        <a class="nav-prev" href="ch04.html"><span class="nav-dir">上一章</span>← 第四章：分子結構</a>
+        <a class="nav-next" href="../index.html"><span class="nav-dir">回到</span>課程首頁 →</a>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
